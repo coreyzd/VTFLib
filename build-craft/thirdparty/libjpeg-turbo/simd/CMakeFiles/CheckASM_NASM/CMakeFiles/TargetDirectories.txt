@@ -1,0 +1,2 @@
+C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/libjpeg-turbo/simd/CMakeFiles/CheckASM_NASM/CMakeFiles/edit_cache.dir
+C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/libjpeg-turbo/simd/CMakeFiles/CheckASM_NASM/CMakeFiles/rebuild_cache.dir

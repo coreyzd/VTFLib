@@ -1,0 +1,10 @@
+prefix=C:/Program Files (x86)/VTFLib
+exec_prefix=C:/Program Files (x86)/VTFLib
+libdir=C:/Program Files (x86)/VTFLib/lib
+includedir=C:/Program Files (x86)/VTFLib/include
+
+Name: libjpeg
+Description: A SIMD-accelerated JPEG codec that provides the libjpeg API
+Version: 2.1.5.1
+Libs: -L${libdir} -ljpeg
+Cflags: -I${includedir}

@@ -1,6 +1,6 @@
-# .vtf thumbnailers for Linux file managers. Both share one decoder.
-#   vtf-thumbnailer   freedesktop thumbnailer (Nautilus, Nemo, Caja, Thunar, ...)
-#   vtfthumbnail.so   KDE KIO plugin (Dolphin, ...)
+# .vtf thumbnailers for file managers. Both share one decoder.
+#   vtf-thumbnailer   freedesktop thumbnailer (Nautilus, Nemo, Caja, Thunar, ...), Linux only
+#   vtfthumbnail      KDE KIO plugin (Dolphin, ...), Linux and Windows (KDE Craft)
 
 find_package(Qt6 QUIET COMPONENTS Core Gui)
 if(NOT Qt6Gui_FOUND)
@@ -8,8 +8,11 @@ if(NOT Qt6Gui_FOUND)
 	return()
 endif()
 
+# The decoder is VtfRender.cpp, not VtfThumbnail.cpp: that name differs from
+# the plugin's vtfthumbnail.cpp only by case, and the two cannot both exist
+# in one folder on Windows.
 add_library(vtfthumbnail_core STATIC
-	VtfThumbnail.cpp
+	VtfRender.cpp
 	VtfThumbnail.h
 )
 set_target_properties(vtfthumbnail_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
@@ -73,5 +76,32 @@ if(VTFLIB_BUILD_KDE_THUMBNAILER)
 	set(VTFLIB_KDE_THUMBNAILER_DIR "${QT6_INSTALL_PREFIX}/${QT6_INSTALL_PLUGINS}/kf6/thumbcreator"
 		CACHE PATH "Install directory for the KDE .vtf thumbnail plugin")
 
-	install(TARGETS vtfthumbnail LIBRARY DESTINATION "${VTFLIB_KDE_THUMBNAILER_DIR}")
+	install(TARGETS vtfthumbnail
+		LIBRARY DESTINATION "${VTFLIB_KDE_THUMBNAILER_DIR}"
+		COMPONENT kde_thumbnailer
+	)
+
+	if(WIN32)
+		# The plugin is loaded by KDE's thumbnail worker, which lives in the
+		# bin folder of the Craft root: VTFLib++.dll has to be next to it.
+		set(VTFLIB_KDE_RUNTIME_DIR "${QT6_INSTALL_PREFIX}/${QT6_INSTALL_BINS}"
+			CACHE PATH "Install directory for VTFLib++.dll used by the KDE .vtf thumbnail plugin")
+
+		# As a file: installing the target would also install its import library.
+		install(FILES "$<TARGET_FILE:vtflib>"
+			DESTINATION "${VTFLIB_KDE_RUNTIME_DIR}"
+			COMPONENT kde_thumbnailer
+		)
+
+		# Windows has no system-wide MIME database. Qt reads the packages
+		# in <root>/bin/data/mime/packages, so .vtf gets its type from here.
+		set(VTFLIB_KDE_MIME_DIR "${QT6_INSTALL_PREFIX}/${QT6_INSTALL_BINS}/data/mime/packages"
+			CACHE PATH "Install directory for the .vtf MIME type definition")
+
+		install(FILES "${CMAKE_SOURCE_DIR}/VTFEdit/linux/vtfedit-mime.xml"
+			DESTINATION "${VTFLIB_KDE_MIME_DIR}"
+			RENAME vtflib.xml
+			COMPONENT kde_thumbnailer
+		)
+	endif()
 endif()

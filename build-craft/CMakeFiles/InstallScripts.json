@@ -1,0 +1,26 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/libjpeg-turbo/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/libjpeg-turbo/simd/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/libjpeg-turbo/md5/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/Imath/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/Imath/config/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/Imath/src/Imath/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/cmake/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/src/lib/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/src/lib/Iex/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/src/lib/IlmThread/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/src/lib/OpenEXRCore/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/src/lib/OpenEXR/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/src/lib/OpenEXRUtil/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/src/bin/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thirdparty/openexr/src/examples/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/VTFLib/cmake_install.cmake",
+		"C:/Users/corey.holt/Projects/VTFLib/build-craft/thumbnailer/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

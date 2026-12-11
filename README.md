@@ -98,12 +98,24 @@ After `sudo cmake --install build`:
 
 If a file manager keeps showing the old generic icon, it has cached a failed thumbnail from before installation. Clear it with `rm -rf ~/.cache/thumbnails/fail` (or all of `~/.cache/thumbnails`).
 
+#### Dolphin on Windows (KDE Craft)
+
+The KDE plugin can also be built for a Dolphin that was built with [KDE Craft](https://community.kde.org/Craft). It has to be built with the compiler, Qt 6 and KF6 of that Craft root, so configure and build from the Craft shell (`C:\CraftRoot\craft\craftenv.ps1`):
+
+```
+cmake -B build-craft -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=C:/CraftRoot -DVTFLIB_BUILD_KDE_THUMBNAILER=ON -DVTFLIB_BUILD_VTFEDIT=OFF -DVTFLIB_BUILD_VTFCMD=OFF
+cmake --build build-craft --target vtfthumbnail
+cmake --install build-craft --component kde_thumbnailer
+```
+
+The install step copies three files into the Craft root: the plugin (`plugins/kf6/thumbcreator/vtfthumbnail.dll`), `VTFLib++.dll` (`bin`) and the `.vtf` file type (`bin/data/mime/packages/vtflib.xml`). Close Dolphin first, then enable **Valve Texture Format** under *Configure Dolphin → Interface → Previews*.
+
 Build options:
 
 * `VTFLIB_BUILD_VTFCMD` (default ON) - build VTFCmd
 * `VTFLIB_BUILD_VTFEDIT` (default ON) - build VTFEdit++ (requires Qt 6)
 * `VTFLIB_BUILD_THUMBNAILER` (default ON, Linux only) - build `vtf-thumbnailer` for Nautilus, Nemo, Thunar, etc.
-* `VTFLIB_BUILD_KDE_THUMBNAILER` (default ON, Linux only) - build the Dolphin thumbnail plugin if KF6 KIO is found
+* `VTFLIB_BUILD_KDE_THUMBNAILER` (default ON on Linux, OFF on Windows) - build the Dolphin thumbnail plugin if KF6 KIO is found
 
 Binaries are written to `build/bin`
 

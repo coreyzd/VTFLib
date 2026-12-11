@@ -1,0 +1,216 @@
+/****************************************************************************
+** Meta object code from reading C++ file 'vtfthumbnail.cpp'
+**
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.12.0)
+**
+** WARNING! All changes made in this file will be lost!
+*****************************************************************************/
+
+#include <QtCore/qmetatype.h>
+#include <QtCore/qplugin.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
+#if !defined(Q_MOC_OUTPUT_REVISION)
+#error "The header file 'vtfthumbnail.cpp' doesn't include <QObject>."
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.12.0. It"
+#error "cannot be used with the include files from this version of Qt."
+#error "(The moc has changed too much.)"
+#endif
+
+#ifndef Q_CONSTINIT
+#define Q_CONSTINIT
+#endif
+
+QT_WARNING_PUSH
+QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
+namespace {
+struct qt_meta_tag_ZN19VtfThumbnailCreatorE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto VtfThumbnailCreator::qt_create_metaobjectdata<qt_meta_tag_ZN19VtfThumbnailCreatorE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "VtfThumbnailCreator"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<VtfThumbnailCreator, qt_meta_tag_ZN19VtfThumbnailCreatorE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject VtfThumbnailCreator::staticMetaObject = { {
+    QMetaObject::SuperData::link<KIO::ThumbnailCreator::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN19VtfThumbnailCreatorE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN19VtfThumbnailCreatorE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN19VtfThumbnailCreatorE_t>.metaTypes,
+    nullptr
+} };
+
+void VtfThumbnailCreator::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<VtfThumbnailCreator *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *VtfThumbnailCreator::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *VtfThumbnailCreator::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN19VtfThumbnailCreatorE_t>.strings))
+        return static_cast<void*>(this);
+    return KIO::ThumbnailCreator::qt_metacast(_clname);
+}
+
+int VtfThumbnailCreator::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = KIO::ThumbnailCreator::qt_metacall(_c, _id, _a);
+    return _id;
+}
+namespace {
+struct qt_meta_tag_ZN26VtfThumbnailCreatorFactoryE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto VtfThumbnailCreatorFactory::qt_create_metaobjectdata<qt_meta_tag_ZN26VtfThumbnailCreatorFactoryE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "VtfThumbnailCreatorFactory"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<VtfThumbnailCreatorFactory, qt_meta_tag_ZN26VtfThumbnailCreatorFactoryE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject VtfThumbnailCreatorFactory::staticMetaObject = { {
+    QMetaObject::SuperData::link<KPluginFactory::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN26VtfThumbnailCreatorFactoryE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN26VtfThumbnailCreatorFactoryE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN26VtfThumbnailCreatorFactoryE_t>.metaTypes,
+    nullptr
+} };
+
+void VtfThumbnailCreatorFactory::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<VtfThumbnailCreatorFactory *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *VtfThumbnailCreatorFactory::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *VtfThumbnailCreatorFactory::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN26VtfThumbnailCreatorFactoryE_t>.strings))
+        return static_cast<void*>(this);
+    if (!strcmp(_clname, "org.kde.KPluginFactory"))
+        return static_cast< KPluginFactory*>(this);
+    return KPluginFactory::qt_metacast(_clname);
+}
+
+int VtfThumbnailCreatorFactory::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = KPluginFactory::qt_metacall(_c, _id, _a);
+    return _id;
+}
+
+#ifdef QT_MOC_EXPORT_PLUGIN_V2
+static constexpr unsigned char qt_pluginMetaDataV2_VtfThumbnailCreatorFactory[] = {
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x1a,  'V',  't',  'f',  'T',  'h', 
+    'u',  'm',  'b',  'n',  'a',  'i',  'l',  'C', 
+    'r',  'e',  'a',  't',  'o',  'r',  'F',  'a', 
+    'c',  't',  'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa2,  0x6e,  'C',  'a',  'c',  'h',  'e', 
+    'T',  'h',  'u',  'm',  'b',  'n',  'a',  'i', 
+    'l',  0xf5,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa2,  0x69,  'M',  'i',  'm',  'e', 
+    'T',  'y',  'p',  'e',  's',  0x82,  0x6b,  'i', 
+    'm',  'a',  'g',  'e',  '/',  'x',  '-',  'v', 
+    't',  'f',  0x78,  0x1e,  'i',  'm',  'a',  'g', 
+    'e',  '/',  'v',  'n',  'd',  '.',  'v',  'a', 
+    'l',  'v',  'e',  '.',  's',  'o',  'u',  'r', 
+    'c',  'e',  '.',  't',  'e',  'x',  't',  'u', 
+    'r',  'e',  0x64,  'N',  'a',  'm',  'e',  0x74, 
+    'V',  'a',  'l',  'v',  'e',  ' ',  'T',  'e', 
+    'x',  't',  'u',  'r',  'e',  ' ',  'F',  'o', 
+    'r',  'm',  'a',  't', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN_V2(VtfThumbnailCreatorFactory, VtfThumbnailCreatorFactory, qt_pluginMetaDataV2_VtfThumbnailCreatorFactory)
+#else
+QT_PLUGIN_METADATA_SECTION
+Q_CONSTINIT static constexpr unsigned char qt_pluginMetaData_VtfThumbnailCreatorFactory[] = {
+    'Q', 'T', 'M', 'E', 'T', 'A', 'D', 'A', 'T', 'A', ' ', '!',
+    // metadata version, Qt version, architectural requirements
+    0, QT_VERSION_MAJOR, QT_VERSION_MINOR, qPluginArchRequirements(),
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x1a,  'V',  't',  'f',  'T',  'h', 
+    'u',  'm',  'b',  'n',  'a',  'i',  'l',  'C', 
+    'r',  'e',  'a',  't',  'o',  'r',  'F',  'a', 
+    'c',  't',  'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa2,  0x6e,  'C',  'a',  'c',  'h',  'e', 
+    'T',  'h',  'u',  'm',  'b',  'n',  'a',  'i', 
+    'l',  0xf5,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa2,  0x69,  'M',  'i',  'm',  'e', 
+    'T',  'y',  'p',  'e',  's',  0x82,  0x6b,  'i', 
+    'm',  'a',  'g',  'e',  '/',  'x',  '-',  'v', 
+    't',  'f',  0x78,  0x1e,  'i',  'm',  'a',  'g', 
+    'e',  '/',  'v',  'n',  'd',  '.',  'v',  'a', 
+    'l',  'v',  'e',  '.',  's',  'o',  'u',  'r', 
+    'c',  'e',  '.',  't',  'e',  'x',  't',  'u', 
+    'r',  'e',  0x64,  'N',  'a',  'm',  'e',  0x74, 
+    'V',  'a',  'l',  'v',  'e',  ' ',  'T',  'e', 
+    'x',  't',  'u',  'r',  'e',  ' ',  'F',  'o', 
+    'r',  'm',  'a',  't', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN(VtfThumbnailCreatorFactory, VtfThumbnailCreatorFactory)
+#endif  // QT_MOC_EXPORT_PLUGIN_V2
+
+QT_WARNING_POP

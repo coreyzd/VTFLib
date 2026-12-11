@@ -18,7 +18,11 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 option(VTFLIB_BUILD_VTFCMD "Build VTFCmd" ON)
 option(VTFLIB_BUILD_FUZZER "Build VTFFuzzer" OFF)
 option(VTFLIB_BUILD_VTFEDIT "Build VTFEdit" ON)
-if(NOT WIN32)
+if(WIN32)
+	# Off by default: only useful for Dolphin from a KDE Craft root, and it
+	# has to be built with Craft's compiler, Qt 6 and KF6 (see README).
+	option(VTFLIB_BUILD_KDE_THUMBNAILER "Build the KDE/Dolphin .vtf thumbnail plugin for a KDE Craft root" OFF)
+else()
 	option(VTFLIB_BUILD_THUMBNAILER "Build vtf-thumbnailer for Nautilus/Nemo/Thunar etc. (needs Qt 6)" ON)
 	option(VTFLIB_BUILD_KDE_THUMBNAILER "Build the KDE/Dolphin .vtf thumbnail plugin (if KF6 KIO is found)" ON)
 endif()
@@ -50,7 +54,7 @@ if(VTFLIB_BUILD_VTFEDIT)
 	add_subdirectory(VTFEdit)
 endif()
 
-if(NOT WIN32 AND (VTFLIB_BUILD_THUMBNAILER OR VTFLIB_BUILD_KDE_THUMBNAILER))
+if(VTFLIB_BUILD_THUMBNAILER OR VTFLIB_BUILD_KDE_THUMBNAILER)
 	add_subdirectory(thumbnailer)
 endif()
 

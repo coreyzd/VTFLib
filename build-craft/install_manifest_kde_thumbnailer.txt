@@ -1,0 +1,3 @@
+C:/CraftRoot/plugins/kf6/thumbcreator/vtfthumbnail.dll
+C:/CraftRoot/bin/VTFLib++.dll
+C:/CraftRoot/bin/data/mime/packages/vtflib.xml
